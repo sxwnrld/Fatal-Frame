@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <!-- Responsive pour les téléphones -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fatal Frame 1 et 2 – Le manoir et le village oublié</title>
+  <meta name="description" content="Site consacré aux deux premiers jeux d'horreur de la série Fatal Frame (Project Zero) : Fatal Frame et Fatal Frame II : Crimson Butterfly.">
+
+  <!-- Police des titres (Google Fonts) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== EN-TÊTE ===== -->
+  <!-- L'image de fond est mise en CSS -->
+  <header class="entete">
+    <div class="entete-texte">
+      <h1 class="nom-site">Archives Fatal Frame</h1>
+      <p class="slogan">Dossier, histoire et secrets des deux premiers <em>Fatal Frame</em></p>
+    </div>
+  </header>
+
+  <!-- Conteneur en 2 colonnes : menu à gauche, contenu à droite -->
+  <div class="page">
+
+    <!-- ===== MENU ===== -->
+    <nav class="menu" aria-label="Menu principal">
+      <!-- Chaque lien mène à l'id d'une section -->
+      <ul>
+        <li><a href="#serie">La série</a></li>
+        <li><a href="#fatal-frame">Fatal Frame</a></li>
+        <li><a href="#crimson-butterfly">Fatal Frame II</a></li>
+        <li><a href="#galerie">Galerie et avis</a></li>
+      </ul>
+
+      <!-- Encadré des dates importantes -->
+      <div class="bloc-nouvelles">
+        <h2 class="bloc-titre">Dates clés</h2>
+        <ul>
+          <li><span>[13.12.2001]</span> Sortie de <em>Zero</em> au Japon</li>
+          <li><span>[27.11.2003]</span> Sortie de <em>Crimson Butterfly</em> au Japon</li>
+          <li><span>[2012]</span> Remake Wii de l'épisode II</li>
+          <li><span>[12.03.2026]</span> Sortie du remake de <em>Crimson Butterfly</em></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- ===== CONTENU ===== -->
+    <main class="contenu">
+
+      <!-- SECTION 1 : présentation de la série -->
+      <section id="serie" class="section">
+        <h2 class="titre-section">FATAL FRAME</h2>
+
+        <p>
+          <strong>Fatal Frame</strong> est une série de jeux vidéo d'horreur japonaise créée par le studio
+          <strong>Tecmo</strong> (aujourd'hui Koei Tecmo). Elle porte le nom de <em>Zero</em> au Japon et de
+          <em>Project Zero</em> en Europe. Le premier épisode paraît sur PlayStation 2 en 2001, suivi de
+          <em>Crimson Butterfly</em> en 2003.
+        </p>
+        <p>
+          Dans ces jeux, on n'a ni fusil ni épée. La seule arme est un vieil appareil photo, la
+          <strong>Camera Obscura</strong>, capable de capturer et d'exorciser les esprits. Pour se défendre,
+          il faut donc regarder les fantômes en face, dans le viseur, et attendre le bon moment pour appuyer
+          sur le déclencheur.
+        </p>
+
+        <h3>Ce qui rend la série unique</h3>
+        <!-- 3 cartes côte à côte -->
+        <div class="cartes">
+          <article class="carte">
+            <img src="images/carte-camera.png" alt="Une jeune fille regarde à travers le viseur de la Camera Obscura">
+            <h4>La Camera Obscura</h4>
+            <p>Plus on laisse le fantôme s'approcher avant de prendre la photo, plus le cliché lui fait de dégâts.</p>
+          </article>
+          <article class="carte">
+            <img src="images/carte-lieux.png" alt="Deux jumelles traversent un village hanté, entourées de fantômes">
+            <h4>Des lieux maudits</h4>
+            <p>Un manoir abandonné, puis un village disparu des cartes : chaque jeu se déroule dans un seul lieu hanté.</p>
+          </article>
+          <article class="carte">
+            <img src="images/carte-rituel.png" alt="Cinq jeunes filles se tiennent la main dans un lac, en noir et blanc">
+            <h4>Des rituels oubliés</h4>
+            <p>Journaux, notes et enregistrements révèlent peu à peu un rituel shinto qui a mal tourné.</p>
+          </article>
+        </div>
+
+        <h3>Comparaison des deux premiers jeux</h3>
+        <!-- Le conteneur permet de faire défiler le tableau sur petit écran -->
+        <div class="tableau-conteneur">
+          <table class="tableau">
+            <caption>Fatal Frame et Fatal Frame II en un coup d'œil</caption>
+            <thead>
+              <tr>
+                <th scope="col">Critère</th>
+                <th scope="col">Fatal Frame</th>
+                <th scope="col">Fatal Frame II : Crimson Butterfly</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Sortie au Japon</th>
+                <td>13 décembre 2001</td>
+                <td>27 novembre 2003</td>
+              </tr>
+              <tr>
+                <th scope="row">Console d'origine</th>
+                <td>PlayStation 2</td>
+                <td>PlayStation 2</td>
+              </tr>
+              <tr>
+                <th scope="row">Héroïne</th>
+                <td>Miku Hinasaki</td>
+                <td>Mio Amakura</td>
+              </tr>
+              <tr>
+                <th scope="row">Personne recherchée</th>
+                <td>Son frère, Mafuyu</td>
+                <td>Sa sœur jumelle, Mayu</td>
+              </tr>
+              <tr>
+                <th scope="row">Lieu</th>
+                <td>Le manoir Himuro</td>
+                <td>Le village de Minakami</td>
+              </tr>
+              <tr>
+                <th scope="row">Époque</th>
+                <td>1986</td>
+                <td>Les années 1980</td>
+              </tr>
+              <tr>
+                <th scope="row">Nouvelles versions</th>
+                <td>Version Xbox (2002)</td>
+                <td>Version Xbox (2004), remake sur Wii (2012), remake complet (2026)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- SECTION 2 : le premier jeu -->
+      <section id="fatal-frame" class="section">
+        <h2 class="titre-section">Fatal Frame (2001)</h2>
+
+        <figure class="jaquette">
+          <img src="images/ff1-jaquette.jpg" alt="Cover nord-américaine de Fatal Frame sur PlayStation 2, montrant Miku Hinasaki">
+          <figcaption>La cover nord-américaine du jeu sur PlayStation 2</figcaption>
+        </figure>
+
+        <p>
+          Nous sommes en <strong>1986</strong>. Mafuyu Hinasaki part à la recherche de son mentor, le romancier
+          Junsei Takamine, disparu avec ses assistants dans le <strong>manoir Himuro</strong>, une demeure isolée
+          réputée hantée. Mafuyu ne revient jamais. Sa jeune sœur <strong>Miku</strong>, qui partage avec lui un
+          sixième sens hérité de leur mère, décide d'entrer à son tour dans le manoir pour le retrouver.
+        </p>
+        <p>
+          Elle y découvre la Camera Obscura et, peu à peu, l'histoire d'un terrible <strong>rite d'étranglement</strong>
+          pratiqué par la famille Himuro pour sceller une porte vers le monde des morts. Le jeu se divise en un
+          prologue et quatre chapitres, appelés « nuits ». À sa sortie en Amérique du Nord, en 2002, il a même été
+          présenté comme « inspiré d'une histoire vraie ».
+        </p>
+
+        <h3>Miku et le manoir</h3>
+        <p class="consigne">Pointez une petite image : sa grande version apparaît à côté.</p>
+
+        <!-- Visionneuse : au survol d'une miniature, sa grande version s'affiche dans l'écran.
+             mini-1 va avec grande-1, mini-2 avec grande-2, etc. (tout est géré en CSS) -->
+        <div class="visionneuse">
+          <img class="mini mini-1" src="images/ff1-miku-camera.jpg" alt="Miniature de Miku tenant la Camera Obscura">
+          <img class="mini mini-2" src="images/manoir-himuro.png" alt="Miniature du manoir Himuro">
+          <img class="mini mini-3" src="images/foret-lampe.png" alt="Miniature d'une jeune fille avec une lampe de poche dans une forêt sombre">
+          <div class="ecran">
+            <p class="ecran-vide">Survolez une miniature…</p>
+            <img class="grande grande-1" src="images/ff1-miku-camera.jpg" alt="Miku Hinasaki, blessée, tenant la Camera Obscura, en grand">
+            <img class="grande grande-2" src="images/manoir-himuro.png" alt="Le manoir Himuro, en grand">
+            <img class="grande grande-3" src="images/foret-lampe.png" alt="Une jeune fille éclaire un chemin de forêt avec sa lampe de poche, en grand">
+          </div>
+        </div>
+
+        <h3>Les points forts du jeu</h3>
+        <ul class="liste-points">
+          <li><span class="sous-titre">Une ambiance sonore oppressante</span> : craquements du plancher, chuchotements et chants lointains remplacent la musique.</li>
+          <li><span class="sous-titre">Le filament</span> : un indicateur sur la caméra s'allume quand un esprit se trouve à proximité.</li>
+          <li><span class="sous-titre">Kirie</span> : la dernière prêtresse du rituel, au cœur du mystère du manoir.</li>
+        </ul>
+
+        <h3>L'histoire complète du premier jeu</h3>
+        <!-- Vidéo YouTube intégrée -->
+        <div class="video">
+          <iframe src="https://www.youtube-nocookie.com/embed/CdD4CISvOWI"
+                  title="La chronologie complète de Fatal Frame 1, par Tara A. Devlin"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  referrerpolicy="strict-origin-when-cross-origin"
+                  allowfullscreen></iframe>
+        </div>
+        <p class="legende">
+          La chronologie complète de Fatal Frame 1, racontée par Tara A. Devlin (Kowabana), en anglais.
+          <a href="https://www.youtube.com/watch?v=CdD4CISvOWI" target="_blank" rel="noopener">Ouvrir la vidéo sur YouTube</a>
+        </p>
+      </section>
+
+      <!-- SECTION 3 : le deuxième jeu -->
+      <section id="crimson-butterfly" class="section">
+        <h2 class="titre-section">Fatal Frame II : Crimson Butterfly (2003)</h2>
+
+        <!-- Deux images côte à côte -->
+        <div class="duo">
+          <figure class="jaquette">
+            <img src="images/ff2-illustration.jpg" alt="Illustration de Fatal Frame II : deux jumelles en kimono blanc reliées par une corde rouge">
+            <figcaption>L'illustration de Fatal Frame II : Crimson Butterfly</figcaption>
+          </figure>
+          <figure class="jaquette">
+            <img src="images/ff2-jumelles.jpg" alt="Les jumelles Mio et Mayu Amakura, dos à dos, se tenant la main">
+            <figcaption>Les jumelles Mio et Mayu Amakura</figcaption>
+          </figure>
+        </div>
+
+        <p>
+          Le sous-titre <em>Crimson Butterfly</em> signifie « papillon pourpre ». Les sœurs jumelles <strong>Mio</strong> et <strong>Mayu Amakura</strong> reviennent une dernière fois
+          dans la forêt de leur enfance, dans la région de Minakami, avant qu'un barrage ne la fasse disparaître sous
+          les eaux. Mayu suit un mystérieux <strong>papillon rouge</strong> au fond des bois, et Mio la rattrape
+          dans un village abandonné plongé dans une nuit sans fin.
+        </p>
+        <p>
+          Ce village, surnommé « le village perdu », a été le théâtre du <strong>rituel du Sacrifice écarlate</strong>,
+          au cours duquel une jumelle devait tuer l'autre. L'échec de ce rituel, avec les sœurs Sae et Yae Kurosawa,
+          a provoqué la disparition du village. Mayu tombe peu à peu sous l'emprise de l'esprit de Sae, et Mio doit
+          la protéger, Camera Obscura à la main. L'histoire est indépendante du premier jeu.
+        </p>
+
+        <h3>Les différentes versions</h3>
+        <ul class="liste-points">
+          <li><span class="sous-titre">2003</span> : version originale sur PlayStation 2.</li>
+          <li><span class="sous-titre">2004</span> : version enrichie sur Xbox.</li>
+          <li><span class="sous-titre">2012</span> : remake sur Wii, sorti au Japon et en Europe (<em>Project Zero 2 : Wii Edition</em>).</li>
+          <li><span class="sous-titre">12 mars 2026</span> : remake complet, développé par le studio Team NINJA, sur PlayStation 5, Xbox Series X|S, Nintendo Switch 2 et PC.</li>
+        </ul>
+
+        <h3>Bande-annonce du remake</h3>
+        <div class="video">
+          <iframe src="https://www.youtube-nocookie.com/embed/nqgbZ_2puYw"
+                  title="Bande-annonce de lancement du remake de Fatal Frame II"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  referrerpolicy="strict-origin-when-cross-origin"
+                  allowfullscreen></iframe>
+        </div>
+        <p class="legende">
+          Bande-annonce officielle de Koei Tecmo (voix originales).
+          <a href="https://youtu.be/nqgbZ_2puYw" target="_blank" rel="noopener">Ouvrir la vidéo sur YouTube</a>
+        </p>
+      </section>
+
+      <!-- SECTION 4 : galerie et formulaire -->
+      <section id="galerie" class="section">
+        <h2 class="titre-section">Galerie et avis</h2>
+
+        <h3>Galerie de photos</h3>
+        <div class="galerie">
+          <figure>
+            <img src="images/ff1-jaquette.jpg" alt="Cover de Fatal Frame sur PlayStation 2">
+            <figcaption>La cover de Fatal Frame</figcaption>
+          </figure>
+          <figure>
+            <img src="images/ff1-miku-camera.jpg" alt="Miku Hinasaki tenant la Camera Obscura">
+            <figcaption>Miku et la Camera Obscura</figcaption>
+          </figure>
+          <figure>
+            <img src="images/esprits.jpg" alt="Deux jeunes filles dans l'obscurité, entourées de mains fantomatiques et de traces de sang">
+            <figcaption>Les esprits qui rôdent</figcaption>
+          </figure>
+          <figure>
+            <img src="images/village-minakami.png" alt="Une ruelle sombre bordée de vieilles maisons en bois dans le village de Minakami">
+            <figcaption>Le village de Minakami</figcaption>
+          </figure>
+          <figure>
+            <img src="images/ff2-illustration.jpg" alt="Illustration de Fatal Frame II avec les jumelles reliées par une corde rouge">
+            <figcaption>L'illustration de Fatal Frame II</figcaption>
+          </figure>
+          <figure>
+            <img src="images/ff2-jumelles.jpg" alt="Mio et Mayu Amakura se tenant la main">
+            <figcaption>Mio et Mayu Amakura</figcaption>
+          </figure>
+        </div>
+
+        <h3>Donnez votre avis</h3>
+        <!-- Formulaire (pas de serveur, donc rien n'est réellement envoyé) -->
+        <form class="formulaire" action="#" method="post">
+          <div class="champ">
+            <label for="nom">Nom</label>
+            <input type="text" id="nom" name="nom" placeholder="Votre nom" required>
+          </div>
+          <div class="champ">
+            <label for="courriel">Courriel</label>
+            <input type="email" id="courriel" name="courriel" placeholder="nom@exemple.com" required>
+          </div>
+          <div class="champ">
+            <label for="jeu">Votre jeu préféré</label>
+            <select id="jeu" name="jeu">
+              <option value="ff1">Fatal Frame (2001)</option>
+              <option value="ff2">Fatal Frame II : Crimson Butterfly (2003)</option>
+              <option value="remake">Le remake de Crimson Butterfly (2026)</option>
+            </select>
+          </div>
+          <!-- Même name pour les deux boutons radio : un seul choix possible -->
+          <fieldset class="champ">
+            <legend>Avez-vous terminé le jeu ?</legend>
+            <label class="choix"><input type="radio" name="termine" value="oui" checked> Oui</label>
+            <label class="choix"><input type="radio" name="termine" value="non"> Pas encore</label>
+          </fieldset>
+          <div class="champ champ-large">
+            <label for="message">Votre message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Quelle scène vous a le plus effrayé ?"></textarea>
+          </div>
+          <button type="submit" class="bouton">Envoyer</button>
+        </form>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- ===== PIED DE PAGE ===== -->
+  <footer class="pied">
+    <div class="pied-sources">
+      <h2>Sources</h2>
+      <ul>
+        <li><a href="https://www.jeuxvideo.com/jeux/jeu-58878/" target="_blank" rel="noopener">Jeuxvideo.com – fiche de Project Zero</a></li>
+        <li><a href="https://www.koeitecmoeurope.com/zero/crimson-re/fr/" target="_blank" rel="noopener">Koei Tecmo Europe – site officiel du remake (en français)</a></li>
+        <li><a href="https://www.playstation.com/fr-ca/games/fatal-frame-ii-crimson-butterfly-remake/" target="_blank" rel="noopener">PlayStation Canada – fiche du remake de Fatal Frame II</a></li>
+        <li><a href="https://www.xboxygen.com/?p=352374" target="_blank" rel="noopener">Xboxygen – test du remake de Fatal Frame II</a></li>
+        <li><a href="https://leclaireur.fnac.com/article/657379-project-zero-la-saga-a-t-elle-reussi-a-sauver-le-genre-horrifique/" target="_blank" rel="noopener">L'Éclaireur Fnac – Comment Project Zero a contribué à sauver le genre horrifique</a></li>
+      </ul>
+    </div>
+    <div class="pied-reseaux">
+      <h2>Réseaux sociaux</h2>
+      <div class="icones">
+        <a href="https://www.youtube.com/@KOEITECMOAMERICA" target="_blank" rel="noopener" aria-label="YouTube"><ion-icon name="logo-youtube"></ion-icon></a>
+        <a href="https://github.com/sxwnrld" target="_blank" rel="noopener" aria-label="GitHub"><ion-icon name="logo-github"></ion-icon></a>      </div>
+      <p class="mention">Site réalisé dans le cadre d'un travail scolaire. <em>Fatal Frame</em> est une marque de Koei Tecmo.</p>
+    </div>
+  </footer>
+
+  <!-- Icônes Ionicons (pour les balises ion-icon du pied de page) -->
+  <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</body>
+</html>

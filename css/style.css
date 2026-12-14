@@ -1,0 +1,744 @@
+/* =========================================================
+   Fatal Frame 1 et 2 – feuille de style
+   Fond noir, texte beige, liens rouges, menu sur le côté
+   ========================================================= */
+
+/* Couleurs et polices utilisées dans tout le site */
+:root {
+  --noir: #000;
+  --beige: #d7c19c;
+  --rose-pale: #ffddca;
+  --rouge: #e10800;
+  --rouge-sombre: #5a0000;
+  --orange: #ff9d2e;
+  --bleu: #3ab0ff;
+  --case: #120202;
+  --police-titre: "Shippori Mincho", "Times New Roman", serif;
+  --police-texte: Verdana, Arial, Helvetica, sans-serif;
+}
+
+/* La largeur inclut le padding et la bordure */
+* {
+  box-sizing: border-box;
+}
+
+/* Défilement fluide quand on clique dans le menu */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: var(--noir);
+  color: var(--beige);
+  font-family: var(--police-texte);
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+a {
+  color: var(--rouge);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+
+/* ---------- EN-TÊTE ---------- */
+.entete {
+  position: relative;
+  min-height: 280px;
+  padding: 25px 30px;
+  overflow: hidden;
+  background-color: var(--noir);
+  background-image: url("../images/banniere-papillons.png");
+  background-position: center 20%;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+/* Dégradé vers le noir en bas de l'image */
+.entete::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  background: linear-gradient(to bottom, transparent 70%, var(--noir) 100%);
+  pointer-events: none;
+}
+
+/* Boîte du titre, placée au-dessus du dégradé */
+.entete-texte {
+  position: relative;
+  z-index: 1;
+  max-width: 340px;
+  margin-top: 60px;
+  padding: 8px 14px;
+  background: rgba(0, 0, 0, 0.6);
+  border-top: 2px solid var(--rouge-sombre);
+  border-bottom: 2px solid var(--rouge-sombre);
+  box-shadow: 0 0 30px rgba(225, 8, 0, 0.25);
+}
+
+.nom-site {
+  margin: 0;
+  font-family: var(--police-titre);
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: #fff3e6;
+}
+
+.slogan {
+  margin: 0;
+  font-size: 0.85rem;
+  line-height: 1.4;
+  color: var(--rose-pale);
+}
+
+
+/* ---------- MISE EN PAGE (grid) ---------- */
+/* Colonne de 220px pour le menu, le reste pour le contenu */
+.page {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 40px;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+
+/* ---------- MENU ---------- */
+/* Le menu reste visible quand on descend dans la page */
+.menu {
+  position: sticky;
+  top: 15px;
+  align-self: start;
+}
+
+/* Liens du menu les uns sous les autres */
+.menu > ul {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.menu > ul a {
+  display: block;
+  padding: 12px 8px;
+  text-align: center;
+  background: var(--case);
+  border: 3px double var(--rouge-sombre);
+  box-shadow: inset 0 0 12px #000;
+  transition: background-color 0.3s, color 0.3s, letter-spacing 0.3s;
+}
+
+.menu > ul a:hover,
+.menu > ul a:focus {
+  background: var(--rouge-sombre);
+  color: #fff;
+  letter-spacing: 1px;
+  text-decoration: none;
+}
+
+/* Encadré "Dates clés" */
+.bloc-nouvelles {
+  margin-top: 25px;
+  border: 2px solid var(--rouge-sombre);
+  background: #0a0000;
+}
+
+.bloc-titre {
+  margin: 0;
+  padding: 6px;
+  font-size: 0.95rem;
+  text-align: center;
+  color: #fff;
+  background: linear-gradient(#8a0000, #3a0000);
+}
+
+.bloc-nouvelles ul {
+  margin: 0;
+  padding: 10px 12px;
+  list-style: none;
+  font-size: 0.85rem;
+}
+
+.bloc-nouvelles li {
+  margin-bottom: 10px;
+}
+
+/* La date passe à la ligne */
+.bloc-nouvelles span {
+  display: block;
+  color: var(--beige);
+  font-weight: bold;
+}
+
+/* Une ligne sur deux en rouge */
+.bloc-nouvelles li:nth-child(odd) {
+  color: var(--rouge);
+}
+
+
+/* ---------- CONTENU ---------- */
+/* Évite que le tableau ou les vidéos élargissent la colonne */
+.contenu {
+  min-width: 0;
+}
+
+.section {
+  padding: 20px 0 30px;
+  text-align: center;
+  scroll-margin-top: 20px;
+}
+
+.section p {
+  text-align: center;
+}
+
+.titre-section {
+  font-family: var(--police-titre);
+  font-size: 1.6rem;
+  letter-spacing: 1px;
+  color: var(--beige);
+}
+
+/* Trait rouge façon coup de pinceau sous les titres */
+.titre-section::after {
+  content: "";
+  display: block;
+  width: 80%;
+  height: 16px;
+  margin: 14px auto 0;
+  border-radius: 50%;
+  background:
+    radial-gradient(ellipse at 10% 50%, transparent 30%, #e10800 31% 60%, transparent 62%),
+    linear-gradient(90deg, transparent, #b30000 6%, #ff1a0a 50%, #b30000 94%, transparent);
+  filter: blur(1.2px);
+  box-shadow: 0 0 10px #a00000;
+}
+
+/* Grosse première lettre rouge au début de chaque section */
+.section > p:first-of-type::first-letter {
+  font-family: var(--police-titre);
+  font-size: 1.9em;
+  font-weight: 800;
+  color: var(--rouge);
+}
+
+h3 {
+  margin-top: 35px;
+  color: var(--orange);
+  font-size: 1.15rem;
+}
+
+h4 {
+  margin: 8px 0;
+  color: var(--rose-pale);
+}
+
+.sous-titre {
+  color: var(--bleu);
+  font-weight: bold;
+}
+
+
+/* ---------- CARTES (flexbox) ---------- */
+/* Les cartes passent à la ligne s'il manque de place */
+.cartes {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 18px;
+}
+
+.carte {
+  flex: 1 1 180px;
+  max-width: 230px;
+  padding: 16px;
+  background: var(--case);
+  border: 2px solid var(--rouge-sombre);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+/* La carte penche et grossit au survol */
+.carte:hover {
+  transform: rotate(-2deg) scale(1.06);
+  box-shadow: 0 0 18px rgba(225, 8, 0, 0.6);
+}
+
+/* Images recadrées au même format sans être déformées */
+.carte img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  border: 1px solid var(--rouge-sombre);
+  margin-bottom: 10px;
+}
+
+.carte p {
+  font-size: 0.9rem;
+}
+
+
+/* ---------- TABLEAU ---------- */
+/* Barre de défilement si le tableau est trop large */
+.tableau-conteneur {
+  overflow-x: auto;
+}
+
+.tableau {
+  width: 100%;
+  border-collapse: collapse;
+  background: #0a0000;
+  font-size: 0.9rem;
+}
+
+.tableau caption {
+  padding: 8px;
+  color: var(--rose-pale);
+  font-style: italic;
+}
+
+.tableau th,
+.tableau td {
+  padding: 10px;
+  border: 1px solid var(--rouge-sombre);
+}
+
+.tableau thead th {
+  color: #fff;
+  background: linear-gradient(#8a0000, #3a0000);
+}
+
+.tableau tbody th {
+  color: var(--orange);
+  text-align: left;
+}
+
+/* Une ligne sur deux plus claire */
+.tableau tbody tr:nth-child(even) {
+  background: #1a0505;
+}
+
+.tableau tbody tr:hover {
+  background: #2a0000;
+}
+
+
+/* ---------- VISIONNEUSE (grid) ---------- */
+.consigne {
+  font-style: italic;
+  font-size: 0.9rem;
+}
+
+/* Miniatures dans la 1re colonne, écran dans la 2e */
+.visionneuse {
+  display: grid;
+  grid-template-columns: 150px 1fr;
+  grid-template-rows: repeat(3, auto);
+  gap: 12px;
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+/* Miniatures presque en noir et blanc */
+.mini {
+  grid-column: 1;
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  border: 2px solid var(--rouge-sombre);
+  cursor: pointer;
+  filter: grayscale(0.7);
+  transition: filter 0.3s, border-color 0.3s;
+}
+
+.mini:hover {
+  filter: none;
+  border-color: var(--rouge);
+}
+
+/* L'écran prend la hauteur des 3 miniatures */
+.ecran {
+  position: relative;
+  grid-column: 2;
+  grid-row: 1 / 4;
+  border: 3px double var(--rouge-sombre);
+  background: #0a0000;
+  min-height: 260px;
+}
+
+/* Texte centré affiché quand rien n'est survolé */
+.ecran-vide {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  color: #7a6a55;
+}
+
+/* Les grandes images sont superposées et cachées au départ */
+.grande {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  background: #000;
+  opacity: 0;
+  transform: scale(0.9);
+  transition: opacity 0.35s ease, transform 0.35s ease;
+}
+
+/* Au survol d'une miniature, on affiche la grande image qui lui correspond.
+   ~ cible un élément placé après dans le HTML (ici l'écran) */
+.mini-1:hover ~ .ecran .grande-1,
+.mini-2:hover ~ .ecran .grande-2,
+.mini-3:hover ~ .ecran .grande-3 {
+  opacity: 1;
+  transform: scale(1);
+}
+
+
+/* ---------- JAQUETTES ---------- */
+.jaquette {
+  margin: 0 auto 20px;
+  max-width: 280px;
+}
+
+.jaquette img {
+  display: block;
+  width: 100%;
+  border: 3px solid #7a0000;
+  box-shadow: 0 0 25px rgba(225, 8, 0, 0.45);
+  transition: transform 0.4s ease;
+}
+
+.jaquette img:hover {
+  transform: scale(1.04);
+}
+
+.jaquette figcaption {
+  margin-top: 6px;
+  font-size: 0.85rem;
+  font-style: italic;
+  color: var(--rose-pale);
+}
+
+/* Deux images côte à côte, alignées par le bas (section 3) */
+.duo {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 24px;
+  margin-bottom: 20px;
+}
+
+.duo .jaquette {
+  flex: 0 1 300px;
+  margin: 0;
+}
+
+/* La 2e image est plus étroite */
+.duo .jaquette:last-child {
+  flex-basis: 210px;
+}
+
+
+/* ---------- LISTES ---------- */
+.liste-points {
+  max-width: 620px;
+  margin: 0 auto;
+  padding: 0;
+  list-style: none;
+}
+
+.liste-points li {
+  margin-bottom: 10px;
+}
+
+/* Étoile rouge à la place des puces */
+.liste-points li::before {
+  content: "✦ ";
+  color: var(--rouge);
+}
+
+
+/* ---------- VIDÉOS ---------- */
+/* Garde le format 16/9 quelle que soit la largeur */
+.video {
+  max-width: 640px;
+  margin: 0 auto;
+  aspect-ratio: 16 / 9;
+  border: 3px solid var(--rouge-sombre);
+  box-shadow: 0 0 20px #400000;
+}
+
+.video iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.legende {
+  font-size: 0.85rem;
+}
+
+
+/* ---------- GALERIE (grid) ---------- */
+/* Autant de colonnes que possible, de 190px minimum */
+.galerie {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  gap: 14px;
+}
+
+.galerie figure {
+  margin: 0;
+  overflow: hidden;
+  border: 2px solid var(--rouge-sombre);
+  background: #0a0000;
+}
+
+/* Images carrées avec un effet vieille photo */
+.galerie img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  object-position: center top;
+  filter: sepia(0.4) brightness(0.85);
+  transition: transform 0.5s ease, filter 0.5s ease;
+}
+
+/* Zoom et vraies couleurs au survol */
+.galerie figure:hover img {
+  transform: scale(1.12);
+  filter: none;
+}
+
+/* La légende reste au-dessus de l'image zoomée */
+.galerie figcaption {
+  position: relative;
+  padding: 6px;
+  font-size: 0.85rem;
+  color: var(--rose-pale);
+  background: #0a0000;
+  border-top: 2px solid var(--rouge-sombre);
+}
+
+
+/* ---------- FORMULAIRE (grid) ---------- */
+/* Formulaire sur 2 colonnes */
+.formulaire {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 20px;
+  text-align: left;
+  background: var(--case);
+  border: 3px double var(--rouge-sombre);
+}
+
+/* Étiquette au-dessus de la case */
+.champ {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin: 0;
+}
+
+/* Prend toute la largeur du formulaire */
+.champ-large {
+  grid-column: 1 / -1;
+}
+
+/* Boutons radio sur une seule ligne */
+fieldset.champ {
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 15px;
+  border: 1px solid var(--rouge-sombre);
+  padding: 8px 12px;
+}
+
+legend {
+  color: var(--orange);
+  padding: 0 5px;
+}
+
+label {
+  color: var(--orange);
+}
+
+.choix {
+  color: var(--beige);
+}
+
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+  padding: 9px;
+  font-family: var(--police-texte);
+  color: var(--beige);
+  background: #000;
+  border: 1px solid var(--rouge-sombre);
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+/* Bordure rouge quand on écrit dans une case */
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: var(--rouge);
+  box-shadow: 0 0 8px rgba(225, 8, 0, 0.6);
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #6e5d48;
+}
+
+.bouton {
+  grid-column: 1 / -1;
+  justify-self: center;
+  padding: 10px 40px;
+  font-family: var(--police-titre);
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #fff;
+  background: linear-gradient(#8a0000, #3a0000);
+  border: 2px solid var(--rouge);
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+/* Le bouton monte un peu au survol */
+.bouton:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 14px var(--rouge);
+}
+
+
+/* ---------- PIED DE PAGE (flexbox) ---------- */
+.pied {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 30px;
+  padding: 25px 40px;
+  border-top: 3px solid var(--rouge-sombre);
+  background: linear-gradient(#0a0000, #200000);
+  font-size: 0.85rem;
+}
+
+.pied h2 {
+  font-size: 1rem;
+  color: var(--rose-pale);
+  margin-top: 0;
+}
+
+.pied ul {
+  margin: 0;
+  padding-left: 18px;
+}
+
+/* Les sources prennent 2 fois plus de place que les réseaux */
+.pied-sources {
+  flex: 2 1 380px;
+}
+
+.pied-reseaux {
+  flex: 1 1 220px;
+}
+
+.icones {
+  display: flex;
+  gap: 16px;
+}
+
+.icones a {
+  font-size: 1.9rem;
+  color: var(--beige);
+  transition: color 0.3s, transform 0.3s;
+}
+
+.icones a:hover {
+  color: var(--rouge);
+  transform: scale(1.2);
+}
+
+.mention {
+  color: #8c7a62;
+}
+
+
+/* ---------- PETITS ÉCRANS (800px et moins) ---------- */
+@media (max-width: 800px) {
+  .entete {
+    padding: 20px;
+    min-height: 0;
+  }
+
+  .entete-texte {
+    margin-top: 0;
+  }
+
+  .nom-site {
+    font-size: 1.25rem;
+  }
+
+  /* Une seule colonne : le menu passe au-dessus du contenu */
+  .page {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .menu {
+    position: static;
+  }
+
+  /* Liens du menu 2 par ligne */
+  .menu > ul {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .menu > ul li {
+    flex: 1 1 45%;
+  }
+
+  .bloc-nouvelles {
+    display: none;
+  }
+
+  .formulaire {
+    grid-template-columns: 1fr;
+  }
+
+  .visionneuse {
+    grid-template-columns: 90px 1fr;
+  }
+}
